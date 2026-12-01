@@ -3,9 +3,9 @@
 [![Swift Version Compatibility for ClipParse](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fclipparse%2Fclipparse-ios-sdk%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/clipparse/clipparse-ios-sdk)
 [![Platform Compatibility for ClipParse](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fclipparse%2Fclipparse-ios-sdk%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/clipparse/clipparse-ios-sdk)
 
-The official ClipParse SDK for iOS and macOS: add recipe import from TikTok and Instagram links to your Swift or SwiftUI app. Pass a post's link and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings. Distributed as a precompiled XCFramework via Swift Package Manager.
+The official ClipParse SDK for iOS and macOS: add recipe import from TikTok, Instagram, and YouTube Shorts links to your Swift or SwiftUI app. Pass a post's link and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings. Distributed as a precompiled XCFramework via Swift Package Manager.
 
-- [Guide: import recipes from TikTok and Instagram links in an iOS app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-ios), with a SwiftUI screen and the share sheet
+- [Guide: import recipes from TikTok, Instagram, and YouTube Shorts links in an iOS app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-ios), with a SwiftUI screen and the share sheet
 - [Example app](https://github.com/clipparse/tiktok-instagram-recipe-import-swiftui): an open-source SwiftUI app with a share extension
 - [API reference](https://docs.clipparse.com/): every recipe field and outcome
 - [Get a free API key](https://clipparse.com/get-free-key)
@@ -43,7 +43,7 @@ import ClipParse
 
 You need a ClipParse API key: get a free one at [clipparse.com/get-free-key](https://clipparse.com/get-free-key). It takes seconds and doesn't require a credit card.
 
-Create a client with your API key, then extract a recipe from a TikTok or Instagram link:
+Create a client with your API key, then extract a recipe from a TikTok, Instagram, or YouTube Shorts link:
 
 ```swift
 import ClipParse
@@ -80,7 +80,7 @@ API failures throw a typed `ClipParseError`, so you can give users specific feed
 do {
     let result = try await client.extract(url)
 } catch ClipParseError.unsupportedPlatform {
-    // Only TikTok and Instagram links are supported
+    // Only TikTok, Instagram, and YouTube Shorts links are supported
 } catch ClipParseError.postUnavailable {
     // The post was deleted, is private, or doesn't exist
 } catch ClipParseError.invalidAPIKey {
