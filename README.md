@@ -1,5 +1,8 @@
 # ClipParse iOS SDK
 
+[![Swift Version Compatibility for ClipParse](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fclipparse%2Fclipparse-ios-sdk%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/clipparse/clipparse-ios-sdk)
+[![Platform Compatibility for ClipParse](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fclipparse%2Fclipparse-ios-sdk%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/clipparse/clipparse-ios-sdk)
+
 The official ClipParse SDK for iOS and macOS: add recipe import from TikTok and Instagram links to your Swift or SwiftUI app. Pass a post's link and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings. Distributed as a precompiled XCFramework via Swift Package Manager.
 
 - [Guide: import recipes from TikTok and Instagram links in an iOS app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-ios), with a SwiftUI screen and the share sheet
