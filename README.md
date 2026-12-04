@@ -29,7 +29,7 @@ Or add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/clipparse/clipparse-ios-sdk", from: "1.5.0")
+    .package(url: "https://github.com/clipparse/clipparse-ios-sdk", from: "1.6.0")
 ]
 ```
 
